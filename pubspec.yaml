@@ -1,5 +1,5 @@
 name: esite_cms_sdk
-description: A starting point for Dart libraries or applications.
+description: A comprehensive Dart SDK for the Esite CMS API. Provides type-safe access to manage blogs, content, and resources with multi-tenant and multi-language support.
 version: 0.1.0
 homepage: https://github.com/iddi5504/esite-cms-dart-sdk
 repository: https://github.com/iddi5504/esite-cms-dart-sdk
