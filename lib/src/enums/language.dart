@@ -1,4 +1,1 @@
-enum Language {
-  en, 
-  ar
-}
+enum Language { en, ar }

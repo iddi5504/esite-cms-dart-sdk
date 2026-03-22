@@ -17,7 +17,11 @@ class ApiListResponse<T> {
     required this.content,
   });
 
-  factory ApiListResponse.fromJson(Map<String, dynamic> json, T Function(Object? json) fromJsonT) => _$ApiListResponseFromJson(json, fromJsonT);
+  factory ApiListResponse.fromJson(
+    Map<String, dynamic> json,
+    T Function(Object? json) fromJsonT,
+  ) => _$ApiListResponseFromJson(json, fromJsonT);
 
-  Map<String, dynamic> toJson(Object? Function(T value) toJsonT) => _$ApiListResponseToJson(this, toJsonT);
+  Map<String, dynamic> toJson(Object? Function(T value) toJsonT) =>
+      _$ApiListResponseToJson(this, toJsonT);
 }

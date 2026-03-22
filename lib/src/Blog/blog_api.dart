@@ -1,8 +1,8 @@
-import 'package:dart_package_1/src/Blog/models/blog.dart';
-import 'package:dart_package_1/src/client.dart';
-import 'package:dart_package_1/src/enums/language.dart';
-import 'package:dart_package_1/src/models/api_list_response.dart';
-import 'package:dart_package_1/src/models/api_query.dart';
+import 'package:esite_cms_sdk/src/Blog/models/blog.dart';
+import 'package:esite_cms_sdk/src/client.dart';
+import 'package:esite_cms_sdk/src/enums/language.dart';
+import 'package:esite_cms_sdk/src/models/api_list_response.dart';
+import 'package:esite_cms_sdk/src/models/api_query.dart';
 
 class BlogApi {
   final EsiteClient esiteClient;
@@ -20,9 +20,15 @@ class BlogApi {
       formJsonT: (json) => Blog.fromJson(json as dynamic),
     );
   }
+
   /// get a single blog using the blog slug
   Future<BlogExpanded> getBySlug(String slug, {Language? lang}) async {
     final response = await esiteClient.getById('/blog', slug);
     return BlogExpanded.fromJson(response);
+  }
+
+  // Delete a blog by slug
+  Future<void> deleteBySlug(String slug) async {
+    await esiteClient.delete('/blog', slug);
   }
 }

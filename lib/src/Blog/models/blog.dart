@@ -1,6 +1,6 @@
-import 'package:dart_package_1/src/models/attribute.dart';
-import 'package:dart_package_1/src/models/author.dart';
-import 'package:dart_package_1/src/models/category.dart';
+import 'package:esite_cms_sdk/src/models/attribute.dart';
+import 'package:esite_cms_sdk/src/models/author.dart';
+import 'package:esite_cms_sdk/src/models/category.dart';
 // ignore: depend_on_referenced_packages
 import 'package:json_annotation/json_annotation.dart';
 
@@ -51,7 +51,6 @@ class BlogExpanded {
 
   Map<String, dynamic> toJson() => _$BlogExpandedToJson(this);
 }
-
 
 @JsonSerializable()
 class Blog {

@@ -1,6 +1,8 @@
-name: dart_package_1
+name: esite_cms_sdk
 description: A starting point for Dart libraries or applications.
 version: 1.0.0
+publish_to: "https://pub.dev"
+homepage: https://github.com/yourusername/your_package
 # repository: https://github.com/my_org/my_repo
 
 environment:

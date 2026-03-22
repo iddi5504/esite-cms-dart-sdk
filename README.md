@@ -25,7 +25,7 @@ Add this package to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  dart_package_1: ^1.0.0
+  esite_cms_sdk: ^1.0.0
 ```
 
 Then run:
@@ -41,8 +41,8 @@ dart pub get
 Initialize the Esite client with your API base URL and tenant identifier:
 
 ```dart
-import 'package:dart_package_1/src/client.dart';
-import 'package:dart_package_1/src/Blog/blog_api.dart';
+import 'package:esite_cms_sdk/src/client.dart';
+import 'package:esite_cms_sdk/src/Blog/blog_api.dart';
 
 final client = EsiteClient(
   baseUrl: 'https://gateway.esite-lab.com/api/v1/base/public',
@@ -80,7 +80,7 @@ print(blogPost.content);
 Specify the language for API responses:
 
 ```dart
-import 'package:dart_package_1/src/enums/language.dart';
+import 'package:esite_cms_sdk/src/enums/language.dart';
 
 // Get blog posts in Arabic
 final response = await blogApi.getAll(lang: Language.ar);

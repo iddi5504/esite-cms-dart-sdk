@@ -1,6 +1,5 @@
-
-import 'package:dart_package_1/src/Blog/blog_api.dart';
-import 'package:dart_package_1/src/client.dart';
+import 'package:esite_cms_sdk/src/Blog/blog_api.dart';
+import 'package:esite_cms_sdk/src/client.dart';
 
 final String baseUrl = 'https://gateway.esite-lab.com/api/v1/base/public';
 final String tenant = 'morshed-website';
@@ -10,6 +9,6 @@ void main() async {
   final response = await blogApi.getAll();
   print(response.content);
 
-  final res = await blogApi.getBySlug(response.content.first.slug); 
+  final res = await blogApi.getBySlug(response.content.first.slug);
   print(res);
 }
