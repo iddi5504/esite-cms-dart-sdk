@@ -1,7 +1,6 @@
 name: esite_cms_sdk
 description: A starting point for Dart libraries or applications.
 version: 0.1.0
-publish_to: "https://pub.dev"
 homepage: https://github.com/iddi5504/esite-cms-dart-sdk
 repository: https://github.com/iddi5504/esite-cms-dart-sdk
 
