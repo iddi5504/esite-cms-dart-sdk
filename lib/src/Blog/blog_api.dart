@@ -7,19 +7,22 @@ import 'package:dart_package_1/src/models/api_query.dart';
 class BlogApi {
   final EsiteClient esiteClient;
 
-  BlogApi({
-    required this.esiteClient
-  });
+  BlogApi({required this.esiteClient});
 
-   Future<ApiListResponse<Blog>> getAll({
+  /// get all blogs from the specified tenant
+  Future<ApiListResponse<Blog>> getAll({
     Language? lang,
     ApiListQueryParams? params,
-  }) {
-    final response = esiteClient.get(
+  }) async {
+    return await esiteClient.get(
       '/blog',
       params: params,
       formJsonT: (json) => Blog.fromJson(json as dynamic),
     );
-    return response;
+  }
+  /// get a single blog using the blog slug
+  Future<BlogExpanded> getBySlug(String slug, {Language? lang}) async {
+    final response = await esiteClient.getById('/blog', slug);
+    return BlogExpanded.fromJson(response);
   }
 }

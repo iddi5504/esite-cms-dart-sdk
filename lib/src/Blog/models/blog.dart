@@ -19,12 +19,12 @@ class BlogExpanded {
   final String publishedAt;
   final bool enabled;
   final bool deleted;
-  final Author author;
+  final Author? author;
   final List<Category> categoriesList;
   final List<Attribute> attributeList;
   final Map<String, dynamic> attributeKeyValueList;
   final bool displayAsPlainText;
-  final int authorId;
+  final int? authorId;
 
   BlogExpanded({
     required this.id,

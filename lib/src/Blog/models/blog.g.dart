@@ -18,7 +18,9 @@ BlogExpanded _$BlogExpandedFromJson(Map<String, dynamic> json) => BlogExpanded(
   publishedAt: json['publishedAt'] as String,
   enabled: json['enabled'] as bool,
   deleted: json['deleted'] as bool,
-  author: Author.fromJson(json['author'] as Map<String, dynamic>),
+  author: json['author'] == null
+      ? null
+      : Author.fromJson(json['author'] as Map<String, dynamic>),
   categoriesList: (json['categoriesList'] as List<dynamic>)
       .map((e) => Category.fromJson(e as Map<String, dynamic>))
       .toList(),
@@ -27,7 +29,7 @@ BlogExpanded _$BlogExpandedFromJson(Map<String, dynamic> json) => BlogExpanded(
       .toList(),
   attributeKeyValueList: json['attributeKeyValueList'] as Map<String, dynamic>,
   displayAsPlainText: json['displayAsPlainText'] as bool,
-  authorId: (json['authorId'] as num).toInt(),
+  authorId: (json['authorId'] as num?)?.toInt(),
 );
 
 Map<String, dynamic> _$BlogExpandedToJson(BlogExpanded instance) =>

@@ -53,9 +53,12 @@ class EsiteClient {
     return ApiListResponse.fromJson(response.data, formJsonT);
   }
 
-  Future getById(String path, {Map<String, dynamic>? headers}) async {
+  Future getById(String path, String id, {Map<String, dynamic>? headers, Language? lang = Language.en,}) async {
     final response = await dioInstance.get(
-      path,
+      '$path/$id',
+      queryParameters: {
+        'lang': lang?.name
+      } ,
       options: Options(headers: headers),
     );
     return response.data;
